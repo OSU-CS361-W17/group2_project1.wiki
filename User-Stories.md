@@ -1,6 +1,8 @@
 * Card: As a player, I want to see what ships I have left to place when I'm setting up the game.
 * Card: As a player, I want to fire by clicking the intended square on a grid to make firing more convenient. 
-* Card: As a player, I want to see row and column numbers, similar to what's displayed on a physical Battleship gameboard. 
+* Card: As a player, I want to see row and column numbers, similar to what's displayed on a physical Battleship gameboard.
+Conversation:gameboard labeled similarly to an physical battleship gameboard.  
+Confirmation: To the left of the visual of the visual display for any game grid, are A-J, one letter aligned with each row. Same for columns but 1-10 instead on top. 
 * Card:As a player, I want to see side by side game boards of ship placement and fire history. 
 * Card: As a player, I want to place my ships so that I can start the game. 
 Conversation: place a battleship, aircraft carrier, cruiser, destroyer, and submarine, placed in GSON object. 
