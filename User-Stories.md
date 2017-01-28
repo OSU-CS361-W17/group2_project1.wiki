@@ -1,4 +1,4 @@
-Card: As a player, I want to see what ships I have left to place when I'm setting up the game.
+* Card: As a player, I want to see what ships I have left to place when I'm setting up the game.
 Card: As a player, I want to fire by clicking the intended square on a grid to make firing more convenient. 
 Card: As a player, I want to see row and column numbers, similar to what's displayed on a physical Battleship gameboard. 
 Card:As a player, I want to see side by side game boards of ship placement and fire history. 
