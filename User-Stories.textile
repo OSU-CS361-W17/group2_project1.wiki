@@ -1,21 +1,21 @@
 # Card: As a player, I want to see what ships I have left to place when I'm setting up the game.
 # Card: As a player, I want to fire by clicking the intended square on a grid to make firing more convenient.  
 # Card: As a player, I want to see row and column numbers, similar to what's displayed on a physical Battleship game board.  
-Conversation: game board labeled similarly to an physical battleship game board.  
-Confirmation: To the left of the visual of the visual display for any game grid, are A-J, one letter aligned with each row. Same for columns but 1-10 instead on top.  
+* Conversation: game board labeled similarly to an physical battleship game board.  
+* Confirmation: To the left of the visual of the visual display for any game grid, are A-J, one letter aligned with each row. Same for columns but 1-10 instead on top.  
 # Card: As a player, I want to see side by side game boards of ship placement and fire history.  
 # Card: As a player, I want to place my ships so that I can start the game.  
-Conversation: place a battleship, aircraft carrier, cruiser, destroyer, and submarine, placed in GSON object.  
-Confirmation:To verify, the placed ship will appear on the JSON object. The game has valid coordinates for the ship object.  
+* Conversation: place a battleship, aircraft carrier, cruiser, destroyer, and submarine, placed in GSON object.  
+* Confirmation: To verify, the placed ship will appear on the JSON object. The game has valid coordinates for the ship object.  
 # Card: As a player, I want my opponent to have some intelligence so that the game is challenging.   
-Conversation:computer opponent makes strategic moves. Increases likelihood of winning. Doesn't just fire randomly. 
-Confirmation: The opponent does not fire at same location more than once. Upon a successful hit, computer will fire at an adjacent square. If an adjacent shot hits, will fire along that line until it has sunk.   
+* Conversation: Computer opponent makes strategic moves. Increases likelihood of winning. Doesn't just fire randomly. 
+* Confirmation: The opponent does not fire at same location more than once. Upon a successful hit, computer will fire at an adjacent square. If an adjacent shot hits, will fire along that line until it has sunk.   
 # Card: As a player, I want the interface to not allow illegal moves so that I don't have to remember them.  
 # Card: As I player, I want to fire at my opponents' ships so I can play the game.  
-Conversation:
+* Conversation:
 Select an x,y coordinate on the grid to fire at.  
 Game changes board state.  
-Confirmation:  
+* Confirmation:  
 Board state for that tile has changed to reflect the shot.  
 Coordinates of the shot has been recorded by the game.   
 Changes the state of the board  
