@@ -9,7 +9,7 @@ Conversation: Game board labeled similarly to an physical battleship game board.
 Confirmation: To the left of the visual of the visual display for any game grid, are A-J, one letter aligned with each row. Same for columns but 1-10 instead on top.  
 # Card: As a player, I want to see side by side game boards of ship placement and fire history.  
 # Card: As a player, I want to place my ships so that I can start the game.  
-Conversation: Place a battleship, aircraft carrier, crui****ser, destroyer, and submarine, placed in GSON object.  
+Conversation: Place a battleship, aircraft carrier, cruiser, destroyer, and submarine, placed in GSON object.  
 Confirmation: To verify, the placed ship will appear on the JSON object. The game has valid coordinates for the ship object.  
 # Card: As a player, I want my opponent to have some intelligence so that the game is challenging.     
 # Card: As a player, I want the interface to not allow illegal moves so that I don't have to remember them.  
