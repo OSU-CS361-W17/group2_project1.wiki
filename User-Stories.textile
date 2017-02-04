@@ -22,5 +22,4 @@ Confirmation:
 # Card: As a player, I want to know if my shot hit or missed so I can strategize where to shoot next.  
 # Card: As a player I want my opponent to set up their ships in an unpredictable way to make the game have replay value.  
 # Card: As a player I want the game to remember where I've fired so I can better plan my next move.  
-
-
+# Card: As a player, I want the opponent to be able to fire at a square.
