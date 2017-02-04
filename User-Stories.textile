@@ -1,5 +1,7 @@
 NOTE: Only the user stories implemented in this sprint have Conversation and Confirmation sections. The other user stories will be implemented in later sprints and will be expanded upon at that time.
 
+NOTE2: User tests for stories are explained in the Issues assigned to group members.
+
 # Card: As a player, I want to see what ships I have left to place when I'm setting up the game.
 # Card: As a player, I want to fire by clicking the intended square on a grid to make firing more convenient.  
 # Card: As a player, I want to see row and column numbers, similar to what's displayed on a physical Battleship game board.  
